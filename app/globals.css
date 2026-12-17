@@ -8,8 +8,8 @@
   --shu: #c8321e;       /* 朱 */
   --shu-soft: rgba(200, 50, 30, 0.18);
   --blue: #2f5f8a;
-  --serif: "Hiragino Mincho ProN", "Yu Mincho", "Noto Serif JP", serif;
-  --sans: "Hiragino Sans", "Yu Gothic", "Noto Sans JP", system-ui, sans-serif;
+  --serif: var(--font-serif), "Hiragino Mincho ProN", "Yu Mincho", serif;
+  --sans: var(--font-sans), "Hiragino Sans", "Yu Gothic", system-ui, sans-serif;
 }
 * { box-sizing: border-box; }
 html, body { margin: 0; background: var(--paper); color: var(--ink); font-family: var(--sans); }
